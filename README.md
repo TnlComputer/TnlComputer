@@ -6,7 +6,10 @@ Llevo sistemas viejos a tecnología moderna sin perder datos ni cortar la operac
 Más de 30 años desarrollando y manteniendo software en producción para más de 100 clientes.
 
 📍 Buenos Aires, Argentina · Remoto / híbrido
-💼 [LinkedIn](https://www.linkedin.com/in/jorgegustavomartinez/) · 📩 [mail personal]
+
+💼 [LinkedIn](https://www.linkedin.com/in/jorgegustavomartinez/)
+
+📩 [jgmartinez.dev@gmail.com](mailto:jgmartinez.dev@gmail.com)
 
 ---
 
