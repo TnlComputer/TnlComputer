@@ -58,6 +58,7 @@ API REST stateless con tópicos, respuestas anidadas, solución aceptada y permi
 ## Stack
 
 **Principal:** PHP · Laravel · Livewire · MySQL / MariaDB · Python · SQL · ETL · Git
+
 **También:** JavaScript · Vue · React · Java / Spring Boot · Docker · Looker Studio · integración de pagos (Mercado Pago, PayPal)
 
 ## Formación
