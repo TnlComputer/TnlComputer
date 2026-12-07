@@ -45,6 +45,11 @@ Plataforma de análisis de consumo eléctrico con dashboard, historial, análisi
 
 `React` `Spring Boot` `JWT` `MySQL` `FastAPI`
 
+### 🎣 [El.Anzuelo — E-commerce en React (Talento Tech)](https://github.com/TnlComputer/entrega-final-react)
+Entrega final del curso React JS de Talento Tech: tienda online ficticia con catálogo por rubros, buscador, favoritos, carrito, cupones de descuento y checkout simulado en cuatro pasos con validación de stock del lado del servidor. Incluye panel de administración para productos, ofertas programadas, imágenes, zonas de envío, cupones y usuarios. → [demo](https://react-final-eccomerce.netlify.app/)
+
+`React 19` `Vite` `React Router` `Context API` `React Bootstrap` `Firebase Auth` `Firestore` `Netlify Functions`
+
 ### 💬 [Foro Hub — API REST](https://github.com/TnlComputer/Alura_Latam_-G9-Challenge_Java-Spring-Api-Blog)
 API REST stateless con tópicos, respuestas anidadas, solución aceptada y permisos por rol y autoría.
 
