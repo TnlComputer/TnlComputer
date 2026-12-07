@@ -66,4 +66,4 @@ API REST stateless con tópicos, respuestas anidadas, solución aceptada y permi
 
 ## Formación
 
-Oracle Next Education (ONE) G9 — Alura Latam, 326 h (2026) · Taller Laravel + Vue.js — Ademass, 150 h (2024) · Introducción a la Ciberseguridad — Cisco Networking Academy (2025) · Business Intelligence — Talento Tech (2025)
+Oracle Next Education (ONE) G9 — Alura Latam, 326 h (2026) · React JS — Talento Tech, 80 h (2026) · Taller Laravel + Vue.js — Ademass, 150 h (2024) · Introducción a la Ciberseguridad — Cisco Networking Academy (2025) · Business Intelligence — Talento Tech (2025)
